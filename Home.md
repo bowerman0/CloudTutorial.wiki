@@ -1,5 +1,11 @@
 Cloud Tutorial
 ==============
+
+## Prerequisites
+* A [GitHub](https://github.com/join) account
+* [Node.js](https://nodejs.org/)
+  * (Optional) Visual Studio [Node.js plugin](https://nodejstools.codeplex.com/)
+
 * Create an [Azure website](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/)
   1. Create a web app
   1. Link to github
