@@ -1,6 +1,11 @@
 Cloud Tutorial
 ==============
-* Azure webpages
+* Create an [Azure website](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/)
+  1. Create a web app
+  1. Link to github
+  1. Build and test your application locally
+  1. Publish your application
+  1. Publish changes to your application
 * Node.js server on Azure
 * NoSQL with Cloudant CouchDB on Azure
 * Load Balancing
