@@ -1,5 +1,5 @@
-CloudTutorial
-=============
+Cloud Tutorial
+==============
 * Azure webpages
 * Node.js server on Azure
 * NoSQL with Cloudant CouchDB on Azure
