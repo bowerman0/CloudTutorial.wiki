@@ -26,6 +26,7 @@ Cloud Tutorial
 * Bootstrap
 * JQuery
 * Knockout.js client
+* Meteor.js client
 * Hapi.js server
 * Unit testing with Nodeunit
 * Mocking with Sinon.js
