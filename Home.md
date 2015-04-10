@@ -18,6 +18,7 @@ Cloud Tutorial
   1. Publish changes to your application
 * GitHub project management
   1. Fork the project
+  1. GitHub [Shields](https://github.com/badges/shields)
   1. Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
   1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
 * NPM, the node package manager
