@@ -20,12 +20,16 @@ Cloud Tutorial
   1. Fork the project
   1. Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
   1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
-* Node.js server on Azure
-* NoSQL with Cloudant CouchDB on Azure
-* Load Balancing
-* RedisCache
-* Authentication and Authorization with OAuth
+* NPM, the node package manager
+* Bower, the web package manager
 * Bootstrap
 * JQuery
 * Knockout.js client
+* Hapi.js server
+* Unit testing with Nodeunit
+* Mocking with Sinon.js
+* NoSQL with Cloudant CouchDB on Azure
+* Load Balancing in Azure
+* RedisCache
+* Authentication and Authorization with OAuth
 * WebGL
