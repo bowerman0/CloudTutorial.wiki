@@ -31,6 +31,7 @@ Cloud Tutorial
 * Knockout.js client
 * Meteor.js client
 * Hapi.js server
+* Socket.io and WebSockets
 * Unit testing with Nodeunit
 * Mocking with Sinon.js
 * NoSQL with Cloudant CouchDB on Azure
