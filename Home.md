@@ -25,6 +25,9 @@ Cloud Tutorial
   1. Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
   1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
 * NPM, the node package manager
+* [Grunt](http://gruntjs.com/) The javascript task runner
+  1. [grunt-init](http://gruntjs.com/project-scaffolding)
+  1. [grunt-init node](https://github.com/gruntjs/grunt-init-node)
 * Bower, the web package manager
 * Bootstrap
 * JQuery
