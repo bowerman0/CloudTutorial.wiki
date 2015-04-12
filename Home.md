@@ -37,7 +37,7 @@ Cloud Tutorial
 * Socket.io and WebSockets
 * Unit testing with Nodeunit
 * Mocking with Sinon.js
-* NoSQL with Cloudant CouchDB on Azure
+* NoSQL with [DocumentDB](http://azure.microsoft.com/en-us/documentation/articles/documentdb-nodejs-application/#_Toc395637761)
 * Load Balancing in Azure
 * RedisCache
 * Virtual Network
