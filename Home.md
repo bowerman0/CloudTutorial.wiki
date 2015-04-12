@@ -35,6 +35,7 @@ Cloud Tutorial
 * Meteor.js client
 * Hapi.js server
 * Socket.io and WebSockets
+* Azure Service Bus with [Node](http://codebetter.com/glennblock/2012/02/14/servicebus-support-in-azure-npm-0-5-2/) 
 * Unit testing with Nodeunit
 * Mocking with Sinon.js
 * NoSQL with [DocumentDB](http://azure.microsoft.com/en-us/documentation/articles/documentdb-nodejs-application/#_Toc395637761)
