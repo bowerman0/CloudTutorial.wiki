@@ -19,6 +19,7 @@ Cloud Tutorial
   1. Build and test your application locally
   1. Publish your application
   1. Publish changes to your application
+  1. [Benefits](http://blogs.msdn.com/b/hanuk/archive/2012/05/05/top-benefits-of-running-node-js-on-windows-azure.aspx) of running Node.js on Azure
 * GitHub project management
   1. Fork the project
   1. GitHub [Shields](https://github.com/badges/shields)
@@ -35,7 +36,7 @@ Cloud Tutorial
 * Meteor.js client
 * Hapi.js server
 * Socket.io and WebSockets
-* Azure Service Bus with [Node](http://codebetter.com/glennblock/2012/02/14/servicebus-support-in-azure-npm-0-5-2/) 
+* Azure Service Bus with [Node.js](http://codebetter.com/glennblock/2012/02/14/servicebus-support-in-azure-npm-0-5-2/) 
 * Unit testing with Nodeunit
 * Mocking with Sinon.js
 * NoSQL with [DocumentDB](http://azure.microsoft.com/en-us/documentation/articles/documentdb-nodejs-application/#_Toc395637761)
