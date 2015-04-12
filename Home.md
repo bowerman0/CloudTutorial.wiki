@@ -40,5 +40,6 @@ Cloud Tutorial
 * NoSQL with Cloudant CouchDB on Azure
 * Load Balancing in Azure
 * RedisCache
+* Virtual Network
 * Authentication and Authorization with OAuth
 * WebGL
