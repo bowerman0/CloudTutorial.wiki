@@ -30,7 +30,7 @@ Make sure to have the [Prerequisites](https://github.com/bowerman0/CloudTutorial
 * Mocking with Sinon.js
 * NoSQL with [DocumentDB](http://azure.microsoft.com/en-us/documentation/articles/documentdb-nodejs-application/#_Toc395637761)
 * Load Balancing in Azure
-* RedisCache
+* [RedisCache](http://azure.microsoft.com/en-us/documentation/services/cache/)
 * Virtual Network
 * Authentication and Authorization with OAuth
 * WebGL
