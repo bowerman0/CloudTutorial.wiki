@@ -11,7 +11,8 @@
   1. Publish changes to your application
   1. [Benefits](http://blogs.msdn.com/b/hanuk/archive/2012/05/05/top-benefits-of-running-node-js-on-windows-azure.aspx) of running Node.js on Azure
   1. [Debugging](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-debug/) Node.js websites on Azure
-  1. [IISNode](https://github.com/tjanczuk/iisnode) [settings in YAML](http://tomasz.janczuk.org/2012/05/yaml-configuration-support-in-iisnode.html) 
+  1. [IISNode](https://github.com/tjanczuk/iisnode) [settings in YAML](http://tomasz.janczuk.org/2012/05/yaml-configuration-support-in-iisnode.html)
+
 * [Grunt](http://gruntjs.com/) The javascript task runner
   1. [grunt-init](http://gruntjs.com/project-scaffolding)
   1. [grunt-init node](https://github.com/gruntjs/grunt-init-node)
@@ -24,6 +25,7 @@
   1. Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
   1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
 
+* Chill [Winston](https://github.com/winstonjs/winston), logging is covered
 * Bower, the web package manager
 * Bootstrap
 * JQuery
