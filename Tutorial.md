@@ -1,3 +1,5 @@
+**_(This Tutorial is still a work in progress, and may change drastically.)_**
+
 ## Tutorial
 * [Plan your Front-end JavaScript application](http://developer.telerik.com/featured/planning-front-end-javascript-application/)
 * Create an [Azure website](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/)
