@@ -16,13 +16,14 @@
   1. [grunt-init](http://gruntjs.com/project-scaffolding)
   1. [grunt-init node](https://github.com/gruntjs/grunt-init-node)
 
+* NPM, the node package manager
+
 * GitHub project management
   1. Fork the project
   1. GitHub [Shields](https://github.com/badges/shields)
   1. Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
   1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
 
-* NPM, the node package manager
 * Bower, the web package manager
 * Bootstrap
 * JQuery
