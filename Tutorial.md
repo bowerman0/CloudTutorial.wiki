@@ -37,5 +37,6 @@
 * Load Balancing in Azure
 * [RedisCache](http://azure.microsoft.com/en-us/documentation/services/cache/)
 * Virtual Network
+*  Analyzing sensor data with [Apache Storm](http://azure.microsoft.com/en-us/documentation/articles/hdinsight-storm-sensor-data-analysis/)
 * Authentication and Authorization with OAuth
 * WebGL
