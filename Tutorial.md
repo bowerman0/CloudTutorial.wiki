@@ -23,6 +23,7 @@
   1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
 * Chill [Winston](https://github.com/winstonjs/winston), logging is covered
 * Bower, the web package manager
+  1. Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy bower
 * Bootstrap
 * JQuery
 * Knockout.js client
