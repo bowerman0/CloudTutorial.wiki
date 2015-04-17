@@ -3,6 +3,7 @@
 ## Tutorial
 * [Plan your Front-end JavaScript application](http://developer.telerik.com/featured/planning-front-end-javascript-application/)
 * Session 1: [Create an Azure Node.js website](https://github.com/bowerman0/CloudTutorial/wiki/Sesson-1)
+* Session 2: [npm](https://www.npmjs.com/) and [grunt](http://gruntjs.com/)
 * [Grunt](http://gruntjs.com/) The javascript task runner
   1. [grunt-init](http://gruntjs.com/project-scaffolding)
   1. [grunt-init node](https://github.com/gruntjs/grunt-init-node)
