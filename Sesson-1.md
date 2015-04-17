@@ -64,11 +64,15 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   git commit -m "Add iisnode.yml for debugging."
   git push
   ```
-  * Use the Azure Command Line to view the [Log](http://www.hanselman.com/blog/StreamingDiagnosticsTraceLoggingFromTheAzureCommandLinePlusGlimpse.aspx) Stream:
+  * Use the Azure Command Line to view the [Log](http://www.hanselman.com/blog/StreamingDiagnosticsTraceLoggingFromTheAzureCommandLinePlusGlimpse.aspx) stream with [Debugging](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-debug/):
   ```bash
   azure site log tail [sitename]
   ```
-  * [Debugging](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-debug/) Node.js Web Sites on Azure
+  * Do not forget to disable debugging information for production. Reset iisnode.yml to:
+  ```yml
+  loggingEnabled: false
+  devErrorsEnabled: false
+  ```
 
 1. About your new toy...
   * [Benefits](http://blogs.msdn.com/b/hanuk/archive/2012/05/05/top-benefits-of-running-node-js-on-windows-azure.aspx) of running Node.js on Azure
