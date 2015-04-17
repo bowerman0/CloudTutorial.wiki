@@ -22,6 +22,21 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   ```bash
   git clone https://github.com/[username]/[repository].git
   ```
+  1. Using a text editor, create a new file named server.js.
+  1. Add the following as the contents of the server.js file, and then save it:
+  ```javascript
+  var http = require('http')
+  var port = process.env.PORT || 1337;
+  http.createServer(function(req, res) {
+    res.writeHead(200, { 'Content-Type': 'text/plain' });
+    res.end('Hello World\n');
+  }).listen(port);
+  ```
+  1. Open the command-line, and use the following command to start the web app locally:
+  ```bash
+  node server.js
+  ```
+  1. Open your web browser and navigate to http://localhost:1337. A web page displaying "Hello World" will appear.
 
 1. Previous steps
   1. Create a web app
