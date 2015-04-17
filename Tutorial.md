@@ -4,7 +4,7 @@
 * [Plan your Front-end JavaScript application](http://developer.telerik.com/featured/planning-front-end-javascript-application/)
 * [Session 1](https://github.com/bowerman0/CloudTutorial/wiki/Sesson-1): Create an Azure Node.js website
 * [Session 2](https://github.com/bowerman0/CloudTutorial/wiki/Session-2): [npm](https://www.npmjs.com/), [grunt](http://gruntjs.com/), and [GitHub](https://github.com/)
-
+* Future sessions below...
 * Chill [Winston](https://github.com/winstonjs/winston), logging is covered
 * Bower, the web package manager
   1. Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy bower
