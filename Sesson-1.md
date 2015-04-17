@@ -39,9 +39,13 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   node server.js
   ```
   * Open your web browser and navigate to http://localhost:1337. A web page displaying "Hello World" will appear.
+  * Add server.js to git.
+  ```bash
+  git add server.js
+  ```
   * Commit the contents locally.
   ```bash
-  git commit -am "My first commit."
+  git commit -m "My first commit."
   ```
   * Push the contents to remote.
   ```bash
