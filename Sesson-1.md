@@ -1,5 +1,12 @@
 Create an [Azure website](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/)
 ===============
+1. Create a [new GitHub repository](https://help.github.com/articles/creating-a-new-repository/).
+  * In the upper-right corner of any page, click , and then click New repository.
+  * In the Owner drop-down, select the account you wish to create the repository on.
+  * Type a name for your repository, and an optional description.
+  * Choose a public repository.
+    * You can choose to to make the repository either public or private. Public repositories are visible to the public, while private repositories are only accessible to you, and people you share them with.
+  * Initialize your repository with a README, .gitignore, and a license.
 1. Setup an Azure web site
   * Log in to the [Azure Portal](https://portal.azure.com/).
   * Click the + NEW icon on the bottom left of the portal
@@ -10,13 +17,7 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   * Once the status changes to Running, the portal will automatically open the blade for your web app.
   * Click Deployment. (You may need to scroll to see this part of the blade.)
   * Click Choose Source, then GitHub. Click OK.
-1. Create a [new GitHub repository](https://help.github.com/articles/creating-a-new-repository/).
-  * In the upper-right corner of any page, click , and then click New repository.
-  * In the Owner drop-down, select the account you wish to create the repository on.
-  * Type a name for your repository, and an optional description.
-  * Choose a public repository.
-    * You can choose to to make the repository either public or private. Public repositories are visible to the public, while private repositories are only accessible to you, and people you share them with.
-  * Initialize your repository with a README, .gitignore, and a license.
+  * Authorize access and select the repository name and branch to deploy.
 1. Create 'Hello World' server.js
   * In your command terminal, clone the repository:
   ```bash
@@ -38,6 +39,15 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   node server.js
   ```
   * Open your web browser and navigate to http://localhost:1337. A web page displaying "Hello World" will appear.
+  * Commit the contents locally.
+  ```bash
+  git commit -am "My first commit."
+  ```
+  * Push the contents to remote.
+  ```bash
+  git push
+  ```
+  * Open your web browser and navigate to http://[your_page_name].azurewebsites.net/. A web page displaying "Hello World" will appear.
 
 1. Previous steps
   1. Create a web app
