@@ -32,7 +32,7 @@
   ```
   * add the files to git
   ```bash
-  git commit -m "Committing sample grunt-init "node" template output."
+  git commit -m "Committing grunt-init "node" output."
   ```
 1. GitHub project management
   * Fork the project
