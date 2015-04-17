@@ -25,6 +25,7 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   * Using a text editor, create a new file named server.js.
   * Add the following as the contents of the server.js file, and then save it:
    ```javascript
+   'use strict';
    var http = require('http')
    var port = process.env.PORT || 1337;
    http.createServer(function(req, res) {
