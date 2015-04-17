@@ -12,6 +12,10 @@
   npm install [package-name] --save-dev
   ```
   * Keep your dependencies [up-to-date](https://www.npmjs.com/package/npm-check-updates)
+  * flatten your npm dependencies
+  ```bash
+  npm dedupe
+  ```
 1. Using [grunt-init node](https://github.com/gruntjs/grunt-init-node) to setup [Grunt](http://gruntjs.com/)
   * Install grunt-init
   ```bash
