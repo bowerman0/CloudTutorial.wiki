@@ -53,7 +53,21 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   ```
   * Open your web browser and navigate to http://[your_page_name].azurewebsites.net/. A web page displaying "Hello World" will appear.
 1. [IISNode](https://github.com/tjanczuk/iisnode) [settings in YAML](http://tomasz.janczuk.org/2012/05/yaml-configuration-support-in-iisnode.html)
-  * [Logging](http://www.hanselman.com/blog/StreamingDiagnosticsTraceLoggingFromTheAzureCommandLinePlusGlimpse.aspx) your Azure Web Site
+  * Create the iisnode.yml file next to your server.js file:
+  ```yml
+  loggingEnabled: true
+  devErrorsEnabled: true
+  ```
+  * Commit the changes and push to master:
+  ```bash
+  git add iisnode.yml
+  git commit -m "Add iisnode.yml for debugging."
+  git push
+  ```
+  * Use the Azure Command Line to view the [Log](http://www.hanselman.com/blog/StreamingDiagnosticsTraceLoggingFromTheAzureCommandLinePlusGlimpse.aspx) Stream:
+  ```bash
+  azure site log tail [sitename]
+  ```
   * [Debugging](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-debug/) Node.js Web Sites on Azure
 
 1. About your new toy...
