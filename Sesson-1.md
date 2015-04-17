@@ -1,42 +1,42 @@
 Create an [Azure website](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/)
 ===============
 1. Setup an Azure web site
-  1. Log in to the [Azure Portal](https://portal.azure.com/).
-  1. Click the + NEW icon on the bottom left of the portal
-  1. Click Web + Mobile, then Web app.
-  1. Enter a value for URL.
-  1. Select an App Service plan or create a new one. If you create a new plan, select the pricing tier, location, and other options.
-  1. Click Create.
-  1. Once the status changes to Running, the portal will automatically open the blade for your web app.
-  1. Click Deployment. (You may need to scroll to see this part of the blade.)
-  1. Click Choose Source, then GitHub. Click OK.
+  * Log in to the [Azure Portal](https://portal.azure.com/).
+  * Click the + NEW icon on the bottom left of the portal
+  * Click Web + Mobile, then Web app.
+  * Enter a value for URL.
+  * Select an App Service plan or create a new one. If you create a new plan, select the pricing tier, location, and other options.
+  * Click Create.
+  * Once the status changes to Running, the portal will automatically open the blade for your web app.
+  * Click Deployment. (You may need to scroll to see this part of the blade.)
+  * Click Choose Source, then GitHub. Click OK.
 1. Create a [new GitHub repository](https://help.github.com/articles/creating-a-new-repository/).
-  1. In the upper-right corner of any page, click , and then click New repository.
-  1. In the Owner drop-down, select the account you wish to create the repository on.
-  1. Type a name for your repository, and an optional description.
-  1. Choose a public repository.
-    1. You can choose to to make the repository either public or private. Public repositories are visible to the public, while private repositories are only accessible to you, and people you share them with.
-  1. Initialize your repository with a README, .gitignore, and a license.
+  * In the upper-right corner of any page, click , and then click New repository.
+  * In the Owner drop-down, select the account you wish to create the repository on.
+  * Type a name for your repository, and an optional description.
+  * Choose a public repository.
+    * You can choose to to make the repository either public or private. Public repositories are visible to the public, while private repositories are only accessible to you, and people you share them with.
+  * Initialize your repository with a README, .gitignore, and a license.
 1. Create 'Hello World' server.js
-  1. In your command terminal, clone the repository:
+  * In your command terminal, clone the repository:
   ```bash
   git clone https://github.com/[username]/[repository].git
   ```
-  1. Using a text editor, create a new file named server.js.
-  1. Add the following as the contents of the server.js file, and then save it:
-  ```javascript
-  var http = require('http')
-  var port = process.env.PORT || 1337;
-  http.createServer(function(req, res) {
-    res.writeHead(200, { 'Content-Type': 'text/plain' });
-    res.end('Hello World\n');
-  }).listen(port);
-  ```
-  1. Open the command-line, and use the following command to start the web app locally:
+  * Using a text editor, create a new file named server.js.
+  * Add the following as the contents of the server.js file, and then save it:
+   ```javascript
+   var http = require('http')
+   var port = process.env.PORT || 1337;
+   http.createServer(function(req, res) {
+     res.writeHead(200, { 'Content-Type': 'text/plain' });
+     res.end('Hello World\n');
+   }).listen(port);
+   ```
+  * Open the command-line, and use the following command to start the web app locally:
   ```bash
   node server.js
   ```
-  1. Open your web browser and navigate to http://localhost:1337. A web page displaying "Hello World" will appear.
+  * Open your web browser and navigate to http://localhost:1337. A web page displaying "Hello World" will appear.
 
 1. Previous steps
   1. Create a web app
