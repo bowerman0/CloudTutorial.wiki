@@ -12,9 +12,8 @@
   npm install [package-name] --save-dev
   ```
   * Keep your dependencies [up-to-date](https://www.npmjs.com/package/npm-check-updates)
-1. [Grunt](http://gruntjs.com/) The javascript task runner
-  * [grunt-init](http://gruntjs.com/project-scaffolding)
-  * [grunt-init node](https://github.com/gruntjs/grunt-init-node)
+1. Using [grunt-init node](https://github.com/gruntjs/grunt-init-node) to setup [Grunt](http://gruntjs.com/) The javascript task runner
+  * 
 1. GitHub project management
   * Fork the project
   * GitHub [Shields](https://github.com/badges/shields)
