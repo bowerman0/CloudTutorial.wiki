@@ -21,6 +21,19 @@
   ```bash
   grunt-init node
   ```
+  * Answer the questions on the prompt.
+  * Install the node modules
+  ```bash
+  npm install
+  ```
+  * add the files to git
+  ```bash
+  git add .
+  ```
+  * add the files to git
+  ```bash
+  git commit -m "Committing sample grunt-init "node" template output."
+  ```
 1. GitHub project management
   * Fork the project
   * GitHub [Shields](https://github.com/badges/shields)
