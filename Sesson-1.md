@@ -52,8 +52,9 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   git push
   ```
   * Open your web browser and navigate to http://[your_page_name].azurewebsites.net/. A web page displaying "Hello World" will appear.
+1. [IISNode](https://github.com/tjanczuk/iisnode) [settings in YAML](http://tomasz.janczuk.org/2012/05/yaml-configuration-support-in-iisnode.html)
+  * [Logging](http://www.hanselman.com/blog/StreamingDiagnosticsTraceLoggingFromTheAzureCommandLinePlusGlimpse.aspx) your Azure Web Site
+  * [Debugging](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-debug/) Node.js Web Sites on Azure
+
 1. About your new toy...
   * [Benefits](http://blogs.msdn.com/b/hanuk/archive/2012/05/05/top-benefits-of-running-node-js-on-windows-azure.aspx) of running Node.js on Azure
-  * [Debugging](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-debug/) Node.js Web Sites on Azure
-  * [Logging](http://www.hanselman.com/blog/StreamingDiagnosticsTraceLoggingFromTheAzureCommandLinePlusGlimpse.aspx) your Azure Web Site
-  * [IISNode](https://github.com/tjanczuk/iisnode) [settings in YAML](http://tomasz.janczuk.org/2012/05/yaml-configuration-support-in-iisnode.html)
