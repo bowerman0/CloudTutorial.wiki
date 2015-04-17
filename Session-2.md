@@ -12,8 +12,15 @@
   npm install [package-name] --save-dev
   ```
   * Keep your dependencies [up-to-date](https://www.npmjs.com/package/npm-check-updates)
-1. Using [grunt-init node](https://github.com/gruntjs/grunt-init-node) to setup [Grunt](http://gruntjs.com/) The javascript task runner
-  * 
+1. Using [grunt-init node](https://github.com/gruntjs/grunt-init-node) to setup [Grunt](http://gruntjs.com/)
+  * Install grunt-init
+  ```bash
+  npm install -g grunt-init-node
+  ```
+  * Run grunt-init for node
+  ```bash
+  grunt-init node
+  ```
 1. GitHub project management
   * Fork the project
   * GitHub [Shields](https://github.com/badges/shields)
