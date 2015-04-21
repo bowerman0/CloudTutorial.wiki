@@ -1,12 +1,13 @@
 Create an [Azure website](http://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/)
 ===============
-1. Create a [new GitHub repository](https://help.github.com/articles/creating-a-new-repository/).
+1. Create a new GitHub repository:
   * In the upper-right corner of any page, click , and then click New repository.
   * In the Owner drop-down, select the account you wish to create the repository on.
   * Type a name for your repository, and an optional description.
   * Choose a public repository.
     * You can choose to to make the repository either public or private. Public repositories are visible to the public, while private repositories are only accessible to you, and people you share them with.
   * Initialize your repository with a README, .gitignore, and a license.
+  * _For more detailed information about creating GitHub repositories, see: [Creating a GitHub repository](https://help.github.com/articles/creating-a-new-repository/)_
 1. Setup an Azure web site
   * Log in to the [Azure Portal](https://portal.azure.com/).
   * Click the + NEW icon on the bottom left of the portal
