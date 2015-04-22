@@ -28,12 +28,16 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   * Add the following as the contents of the server.js file, and then save it:
    ```javascript
    'use strict';
-   var http = require('http')
-   var port = process.env.PORT || 1337;
-   http.createServer(function(req, res) {
-     res.writeHead(200, { 'Content-Type': 'text/plain' });
-     res.end('Hello World\n');
-   }).listen(port);
+var http = require('http')
+var port = process.env.PORT || 1337;
+console.log('Starting up - port is:' + port);
+var resCount = 0;
+http.createServer(function(req, res) {
+console.log('Response count:' + ++resCount);
+res.writeHead(200, { 'Content-Type': 'text/plain' });
+res.end('Hello World\n');
+console.log('Sent response to client.');
+}).listen(port);
    ```
   * Open the command-line, and use the following command to start the web app locally:
   ```bash
