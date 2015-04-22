@@ -3,6 +3,7 @@ Cloud Tutorial
 
 ## Prerequisites
 * A [GitHub](https://github.com/join) account
+* Download [git](https://git-scm.herokuapp.com/downloads)
 * [Node.js](https://nodejs.org/)
   * (Optional) Visual Studio [Node.js plugin](https://nodejstools.codeplex.com/)
 * A Microsoft Azure account
