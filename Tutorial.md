@@ -3,7 +3,7 @@
 ## Tutorial
 * **[Plan your Front-end JavaScript application](http://developer.telerik.com/featured/planning-front-end-javascript-application/)**
 * [Session 1](https://github.com/bowerman0/CloudTutorial/wiki/Sesson-1): Create an Azure Node.js website
-* [Session 2](https://github.com/bowerman0/CloudTutorial/wiki/Session-2): [npm](https://www.npmjs.com/), [grunt](http://gruntjs.com/), and [GitHub](https://github.com/)
+* [Session 2](https://github.com/bowerman0/CloudTutorial/wiki/Session-2): [npm](https://www.npmjs.com/) and [grunt](http://gruntjs.com/)
 * [Session 3](https://github.com/bowerman0/CloudTutorial/wiki/Session-3): Hapi.js, Bower, Bootstrap, and JQuery
 * [Session 4](https://github.com/bowerman0/CloudTutorial/wiki/Session-4): Continuous integration and Badges
 * [Session 5](https://github.com/bowerman0/CloudTutorial/wiki/Session-5): Paper.js
