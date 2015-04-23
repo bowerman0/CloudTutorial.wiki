@@ -6,7 +6,8 @@
 * [Session 2](https://github.com/bowerman0/CloudTutorial/wiki/Session-2): [npm](https://www.npmjs.com/), [grunt](http://gruntjs.com/), and [GitHub](https://github.com/)
 * [Session 3](https://github.com/bowerman0/CloudTutorial/wiki/Session-3): Hapi.js, Bower, Bootstrap, and JQuery
 * [Session 4](https://github.com/bowerman0/CloudTutorial/wiki/Session-4): Continuous integration and Badges
-* [Session 5](https://github.com/bowerman0/CloudTutorial/wiki/Session-5): Paper.js 
+* [Session 5](https://github.com/bowerman0/CloudTutorial/wiki/Session-5): Paper.js
+* [Session 6](https://github.com/bowerman0/CloudTutorial/wiki/Session-6): Unit testing and mocking
 * Future sessions below...
 * Chill [Winston](https://github.com/winstonjs/winston), logging is covered
 bower
@@ -14,8 +15,6 @@ bower
 * Meteor.js client
 * Socket.io and WebSockets
 * Azure Service Bus with [Node.js](http://codebetter.com/glennblock/2012/02/14/servicebus-support-in-azure-npm-0-5-2/) 
-* Unit testing with Nodeunit
-* Mocking with Sinon.js
 * NoSQL with [DocumentDB](http://azure.microsoft.com/en-us/documentation/articles/documentdb-nodejs-application/#_Toc395637761)
 * Load Balancing in Azure
 * [RedisCache](http://azure.microsoft.com/en-us/documentation/services/cache/)
