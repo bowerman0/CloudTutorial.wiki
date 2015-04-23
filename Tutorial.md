@@ -5,14 +5,15 @@
 * [Session 1](https://github.com/bowerman0/CloudTutorial/wiki/Sesson-1): Create an Azure Node.js website
 * [Session 2](https://github.com/bowerman0/CloudTutorial/wiki/Session-2): [npm](https://www.npmjs.com/), [grunt](http://gruntjs.com/), and [GitHub](https://github.com/)
 * Future sessions below...
-* Chill [Winston](https://github.com/winstonjs/winston), logging is covered
+* Hapi.js server
 * Bower, the web package manager
-  1. Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy bower
 * Bootstrap
 * JQuery
+  1. Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy 
+* Chill [Winston](https://github.com/winstonjs/winston), logging is covered
+bower
 * Knockout.js client
 * Meteor.js client
-* Hapi.js server
 * Socket.io and WebSockets
 * Azure Service Bus with [Node.js](http://codebetter.com/glennblock/2012/02/14/servicebus-support-in-azure-npm-0-5-2/) 
 * Unit testing with Nodeunit
