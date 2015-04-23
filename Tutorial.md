@@ -8,9 +8,9 @@
 * [Session 4](https://github.com/bowerman0/CloudTutorial/wiki/Session-4): Continuous integration and Badges
 * [Session 5](https://github.com/bowerman0/CloudTutorial/wiki/Session-5): Paper.js
 * [Session 6](https://github.com/bowerman0/CloudTutorial/wiki/Session-6): Unit testing and mocking
+* [Session 7](https://github.com/bowerman0/CloudTutorial/wiki/Session-7): Authorization and Authentication
 * Future sessions below...
 * Chill [Winston](https://github.com/winstonjs/winston), logging is covered
-bower
 * Knockout.js client
 * Meteor.js client
 * Socket.io and WebSockets
@@ -21,5 +21,4 @@ bower
 * Virtual Network
 *  Analyzing sensor data with [Apache Storm](http://azure.microsoft.com/en-us/documentation/articles/hdinsight-storm-sensor-data-analysis/)
   1. Overview of [Storm on Azure](http://azure.microsoft.com/en-us/documentation/articles/hdinsight-storm-overview/)
-* Authentication and Authorization with OAuth
 * WebGL
