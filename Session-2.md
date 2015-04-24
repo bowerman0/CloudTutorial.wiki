@@ -39,7 +39,7 @@
   ```
   * add the files to git
   ```bash
-  git commit -m "Committing grunt-init "node" output."
+  git commit -m "Committing grunt-init node output."
   ```
 1. While you work let grunt watch your changes.
   * In a console type:
