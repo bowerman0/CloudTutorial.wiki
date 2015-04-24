@@ -28,7 +28,7 @@ Create an [Azure website](http://azure.microsoft.com/en-us/documentation/article
   * Add the following as the contents of the server.js file, and then save it:
    ```javascript
    'use strict';
-   var http = require('http')
+   var http = require('http');
    var port = process.env.PORT || 1337;
    console.log('Starting up - port is:' + port);
    var resCount = 0;
