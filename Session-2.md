@@ -38,3 +38,41 @@
   ```bash
   git commit -m "Committing grunt-init "node" output."
   ```
+1. While you work let grunt watch your changes.
+  * In a console type:
+  ```bash
+  grunt watch
+  ```
+  * grunt is now watching your code for changes
+1. [Hapi.js](http://hapijs.com/)
+  * Install hapi.js
+  ```bash
+  npm install --save hapi
+  ```
+  * At the top of server.js add a reference to hapi
+  ```javascript
+  var Hapi = require('hapi');
+  ```
+  * Replace the following code
+   ```javascript
+   'use strict';
+   var http = require('http')
+   var port = process.env.PORT || 1337;
+   console.log('Starting up - port is:' + port);
+   var resCount = 0;
+   http.createServer(function(req, res) {
+     console.log('Response count:' + ++resCount);
+     res.writeHead(200, { 'Content-Type': 'text/plain' });
+     res.end('Hello World\n');
+     console.log('Sent response to client.');
+   }).listen(port);
+   ```
+   with:
+   ```javascript
+   var server = new Hapi.Server();
+   server.connection({ port: 3000 });
+
+   server.start(function () {
+     console.log('Server running at:', server.info.uri);
+   });
+   ```
