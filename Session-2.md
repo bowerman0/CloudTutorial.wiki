@@ -112,7 +112,7 @@
   * Save the above as server.js
   * Start the server with the command:
   ```bash
-  node server.js.
+  node server.js
   ```
   * Go to http://localhost:3000 in your browser, you will see the text: Hello, world!
   * Go to http://localhost:3000/stimpy, you will see the text: Hello, stimpy!
