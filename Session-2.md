@@ -116,3 +116,11 @@
   ```
   * Go to http://localhost:3000 in your browser, you will see the text: Hello, world!
   * Go to http://localhost:3000/stimpy, you will see the text: Hello, stimpy!
+  * add the files to git
+  ```bash
+  git add .
+  ```
+  * add the files to git
+  ```bash
+  git commit -m "Convert raw http to hapi.js server."
+  ```
