@@ -78,11 +78,11 @@
   ```
   * Select the connection port:
   ```javascript
-  if( this.connectionPort ) {
-    server.connection({ port: this.connectionPort });
+  if( process.env.PORT ) {
+    server.connection({ port: process.env.PORT });
   }
   else {
-    server.connection({ port: process.env.PORT });
+    server.connection({ port: 1337 });
   }
   ```
   * Add a route:
