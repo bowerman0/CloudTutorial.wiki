@@ -53,7 +53,7 @@
   ```javascript
   var Hapi = require('hapi');
   ```
-  * Replace the following code
+  * Replace the following code:
    ```javascript
    'use strict';
    var http = require('http')
