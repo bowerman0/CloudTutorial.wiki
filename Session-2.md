@@ -1,3 +1,6 @@
+1. Go to [gitignore.io](gitignore.io) to add ignores
+  * Type node and grunt
+  * Copy the output into your .gitignore file
 1. NPM, the node package manager
   * Installing packages globally
   ```bash
