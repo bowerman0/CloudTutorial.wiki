@@ -55,11 +55,10 @@
   ```
   * Remove http
   ```javascript
-  var http = require('http')
+  var http = require('http');
   ```
   * Replace the following code:
   ```javascript
-  var http = require('http')
   var port = process.env.PORT || 1337;
   console.log('Starting up - port is:' + port);
   var resCount = 0;
@@ -73,8 +72,36 @@
   with:
   ```javascript
   var server = new Hapi.Server();
-  server.connection({ port: 3000 });
+  ```
+  * Select the connection port:
+  ```javascript
+  if( this.connectionPort ) {
+    server.connection({ port: this.connectionPort });
+  }
+  else {
+    server.connection({ port: process.env.PORT });
+  }
+  ```
+  * Add a route:
+  ```javascript
+  server.route({
+      method: 'GET',
+      path: '/',
+      handler: function (request, reply) {
+          reply('Hello, world!');
+      }
+  });
 
+  server.route({
+      method: 'GET',
+      path: '/{name}',
+      handler: function (request, reply) {
+          reply('Hello, ' + encodeURIComponent(request.params.name) + '!');
+      }
+  });
+  ```
+  * Start the server:
+  ```javascript
   server.start(function () {
     console.log('Server running at:', server.info.uri);
   });
