@@ -53,26 +53,29 @@
   ```javascript
   var Hapi = require('hapi');
   ```
+  * Remove http
+  ```javascript
+  var http = require('http')
+  ```
   * Replace the following code:
-   ```javascript
-   'use strict';
-   var http = require('http')
-   var port = process.env.PORT || 1337;
-   console.log('Starting up - port is:' + port);
-   var resCount = 0;
-   http.createServer(function(req, res) {
-     console.log('Response count:' + ++resCount);
-     res.writeHead(200, { 'Content-Type': 'text/plain' });
-     res.end('Hello World\n');
-     console.log('Sent response to client.');
-   }).listen(port);
-   ```
-   with:
-   ```javascript
-   var server = new Hapi.Server();
-   server.connection({ port: 3000 });
+  ```javascript
+  var http = require('http')
+  var port = process.env.PORT || 1337;
+  console.log('Starting up - port is:' + port);
+  var resCount = 0;
+  http.createServer(function(req, res) {
+    console.log('Response count:' + ++resCount);
+    res.writeHead(200, { 'Content-Type': 'text/plain' });
+    res.end('Hello World\n');
+    console.log('Sent response to client.');
+  }).listen(port);
+  ```
+  with:
+  ```javascript
+  var server = new Hapi.Server();
+  server.connection({ port: 3000 });
 
-   server.start(function () {
-     console.log('Server running at:', server.info.uri);
-   });
-   ```
+  server.start(function () {
+    console.log('Server running at:', server.info.uri);
+  });
+  ```
