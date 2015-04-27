@@ -147,20 +147,20 @@
   ```javascript
   server.register({
   register: require('good'),
-      options: {
-        reporters: [
-          new GoodWinston({
-            ops: '*',
-            request: '*',
-            response: '*',
-            log: '*',
-            error: '*'
-          }, winston)
-        ]
-      }
+    options: {
+      reporters: [
+        new GoodWinston({
+          ops: '*',
+          request: '*',
+          response: '*',
+          log: '*',
+          error: '*'
+        }, winston)
+      ]
+    }
   }, function(err) {
-      if(err) {
-        return server.log(['error'],'good load error: ' + err);
-      }
-    });
+    if(err) {
+      return server.log(['error'],'good load error: ' + err);
+    }
+  });
   ```
