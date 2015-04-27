@@ -114,8 +114,8 @@
   ```bash
   node server.js
   ```
-  * Go to http://localhost:3000 in your browser, you will see the text: Hello, world!
-  * Go to http://localhost:3000/stimpy, you will see the text: Hello, stimpy!
+  * Go to http://localhost:1337 in your browser, you will see the text: Hello, world!
+  * Go to http://localhost:1337/stimpy, you will see the text: Hello, stimpy!
   * add the files to git
   ```bash
   git add .
@@ -123,4 +123,39 @@
   * add the files to git
   ```bash
   git commit -m "Convert raw http to hapi.js server."
+  ```
+
+1. Chill [Winston](https://github.com/winstonjs/winston), logging is covered
+  * Install winston:
+  ```bash
+  npm install winston
+  ```
+  * Install good winston:
+  ```bash
+  npm install good-winston
+  ```
+  * Add winston logging to hapi, after this line
+  ```javascript
+  var server = new Hapi.Server();
+  ```
+  add:
+  ```javascript
+  server.register({
+  register: require('good'),
+      options: {
+        reporters: [
+          new GoodWinston({
+            ops: '*',
+            request: '*',
+            response: '*',
+            log: '*',
+            error: '*'
+          }, winston)
+        ]
+      }
+  }, function(err) {
+      if(err) {
+        return server.log(['error'],'good load error: ' + err);
+      }
+    });
   ```
