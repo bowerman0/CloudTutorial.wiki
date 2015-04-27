@@ -134,6 +134,11 @@
   ```bash
   npm install good-winston
   ```
+  * add the includes to server.js
+  ```javascript
+  var GoodWinston = require('good-winston');
+  var winston = require('winston');
+  ```
   * Add winston logging to hapi, after this line
   ```javascript
   var server = new Hapi.Server();
