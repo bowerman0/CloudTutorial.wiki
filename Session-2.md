@@ -164,3 +164,9 @@
     }
   });
   ```
+1. Kudu console
+  * Go to: http://[your_website].scm.azurewebsites.net
+  * Click on the debug console
+  * Navigate to the LogFiles directory
+  * Navigate to the Application directory
+  * Download the latest log file and view the contents
