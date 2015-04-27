@@ -10,7 +10,6 @@
 * [Session 6](https://github.com/bowerman0/CloudTutorial/wiki/Session-6): Unit testing and mocking
 * [Session 7](https://github.com/bowerman0/CloudTutorial/wiki/Session-7): Authorization and Authentication
 * Future sessions below...
-* Chill [Winston](https://github.com/winstonjs/winston), logging is covered
 * Knockout.js client
 * Meteor.js client
 * Socket.io and WebSockets
