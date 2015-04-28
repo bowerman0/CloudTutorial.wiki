@@ -29,6 +29,9 @@
   git clone https://github.com/gruntjs/grunt-init-node.git ~/.grunt-init/node
   ```
   * (Windows users, see [the documentation](http://gruntjs.com/project-scaffolding) for the correct destination directory path)
+  ```bash
+   git clone https://github.com/gruntjs/grunt-init-node.git %USERPROFILE%\.grunt-init\node
+  ```
   * Run grunt-init for node
   ```bash
   grunt-init node
