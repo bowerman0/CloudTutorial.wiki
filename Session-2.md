@@ -54,6 +54,29 @@
   git commit -m "Committing grunt-init node output."
   ```
 1. While you work let grunt watch your changes.
+  * Update your Gruntfile.js to check server.js. In the jshint section, add the following:
+  ```javascript
+  grunt.initConfig({
+  // ...more config here
+    jshint:
+      // ...more config here
+      root: {
+        src: ['*.js']
+      },
+      // ...more config here
+  ```
+  * In the watch section, add the following:
+  ```javascript
+  grunt.initConfig({
+  // ...more config here
+    watch:
+      // ...more config here
+      root: {
+        files: '<%= jshinst.gruntfile.src %>',
+        tasks: ['jshint:gruntfile']
+      },
+      // ...more config here
+  ```
   * In a console type:
   ```bash
   grunt watch
