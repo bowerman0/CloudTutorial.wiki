@@ -24,6 +24,10 @@
   ```bash
   npm install -g grunt-init
   ```
+ * (Windows users need to also install grunt-cli)
+  ```bash
+  npm install -g grunt-cli
+  ```
   * Once grunt-init is installed, place this template in your ~/.grunt-init/ directory. It's recommended that you use git to clone this template into that directory, as follows:
   ```bash
   git clone https://github.com/gruntjs/grunt-init-node.git ~/.grunt-init/node
