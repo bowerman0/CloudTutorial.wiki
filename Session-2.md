@@ -73,7 +73,7 @@
       // ...more config here
       root: {
         files: '<%= jshinst.gruntfile.src %>',
-        tasks: ['jshint:gruntfile']
+        tasks: ['jshint:root', 'nodeunit']
       },
       // ...more config here
   ```
