@@ -140,11 +140,15 @@
 1. Chill [Winston](https://github.com/winstonjs/winston), logging is covered
   * Install winston:
   ```bash
-  npm install winston
+  npm install winston --save
   ```
   * Install good winston:
   ```bash
-  npm install good-winston
+  npm install good-winston --save
+  ```
+  * Install good:
+  ```bash
+  npm install good --save
   ```
   * add the includes to server.js
   ```javascript
