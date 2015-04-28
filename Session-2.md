@@ -22,7 +22,7 @@
 1. Using [grunt-init node](https://github.com/gruntjs/grunt-init-node) to setup [Grunt](http://gruntjs.com/)
   * Install grunt-init
   ```bash
-  npm install -g grunt-init-node
+  npm install -g grunt-init
   ```
   * Run grunt-init for node
   ```bash
