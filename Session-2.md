@@ -72,7 +72,7 @@
     watch:
       // ...more config here
       root: {
-        files: '<%= jshinst.gruntfile.src %>',
+        files: '<%= jshinst.root.src %>',
         tasks: ['jshint:root', 'nodeunit']
       },
       // ...more config here
