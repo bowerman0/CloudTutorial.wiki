@@ -19,6 +19,8 @@
   ```bash
   npm dedupe
   ```
+   * [More information about node_modules](http://nodejs.org/docs/v0.4.1/api/modules.html)
+
 1. Using [grunt-init node](https://github.com/gruntjs/grunt-init-node) to setup [Grunt](http://gruntjs.com/)
   * Install grunt-init
   ```bash
