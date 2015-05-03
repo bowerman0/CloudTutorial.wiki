@@ -32,6 +32,11 @@
     }
   });
   ```
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Add hapi route to bower packages."
+  ```
 1. Update Kudu [deployment](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy bower packages
   * Add the deployment script to your project (Note: This will generate bash on Unix and batch on Windows by default. You can use the ``` -t, --scriptType [batch|bash] ``` argument to generate either.)
   ```bash
@@ -50,14 +55,54 @@
   * TODO: Add batch equivalent here:
   ```batch
   ```
-1. Bootstrap
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Update kudu deployment to use bower."
+  ```
 1. JQuery
   * User Bower to install JQuery. In your project directory, run:
   ```bash
   bower install jquery --save
   ```
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Add jquery to bower dependencies."
+  ```
+1. Bootstrap
   * Use Bower to install bootstrap. In your project directory, run:
   ```bash
   bower install bootstap --save
   ```
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Add bootstrap to bower dependencies."
+  ```
 1. Update main page to use Bootstrap template
+  * Create a public directory with index.html
+  ```bash
+  mkdir public
+  cd public
+  touch index.html
+  ```
+  * Edit index.html
+  ```html
+  <html>
+    <head>
+      <title>Sample "Hello, World" Application</title>
+    </head>
+    <body bgcolor=white>
+      <table border="0" cellpadding="10">
+        <tr>
+          <td>
+            <h1>Sample "Hello, World" Application</h1>
+          </td>
+        </tr>
+      </table>
+      <p>This is the home page for the HelloWorld Web application. </p>
+      <p>To prove that they work, you can execute either of the following links:
+    </body>
+  </html>
+  ```
