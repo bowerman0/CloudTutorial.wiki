@@ -23,3 +23,4 @@
   * Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy 
 1. Bootstrap
 1. JQuery
+1. Update main page to use Bootstrap template
