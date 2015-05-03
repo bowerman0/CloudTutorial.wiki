@@ -19,8 +19,7 @@
   git add .
   git commit -m "Add bower to manage front-end dependencies."
   ```
-1. Custom Kudu deployment
-  * Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy 
+1. Update Kudu [deployment](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy bower packages
 1. Bootstrap
 1. JQuery
 1. Update main page to use Bootstrap template
