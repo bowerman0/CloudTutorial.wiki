@@ -125,3 +125,4 @@
   git commit -m "Create static assets."
   ```
   * Experiment with [bootstrap themes](http://startbootstrap.com/template-categories/all/)
+  * Use Bower to [install](http://bower.io/docs/api/#install) your theme.
