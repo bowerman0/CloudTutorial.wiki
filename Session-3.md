@@ -19,6 +19,19 @@
   git add .
   git commit -m "Add bower to manage front-end dependencies."
   ```
+  * Add a hapi route to the bower_components:
+  ```javascript
+  server.route({
+    method : "GET",
+    path : '/assets/{param*}',
+    handler : {
+      directory : {
+        path : this.basePath + '/bower_components',
+    listing : true
+      }
+    }
+  });
+  ```
 1. Update Kudu [deployment](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy bower packages
   * Add the deployment script to your project (Note: This will generate bash on Unix and batch on Windows by default. You can use the ``` -t, --scriptType [batch|bash] ``` argument to generate either.)
   ```bash
