@@ -48,9 +48,13 @@
   fi  
   ```
 1. Bootstrap
+1. JQuery
+  * User Bower to install JQuery. In your project directory, run:
+  ```bash
+  bower install jquery --save
+  ```
   * Use Bower to install bootstrap. In your project directory, run:
   ```bash
   bower install bootstap --save
   ```
-1. JQuery
 1. Update main page to use Bootstrap template
