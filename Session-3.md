@@ -10,6 +10,15 @@
   ```bash
   bower init
   ```
+  * Interactively generate bower.json
+    1. Enter values as prompted.
+    1. Select [node](http://stackoverflow.com/a/22683614/4812717) for module type.
+  * Add Bower to [.gitignore](https://www.gitignore.io/)
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Add bower to manage front-end dependencies."
+  ```
 1. Custom Kudu deployment
   * Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy 
 1. Bootstrap
