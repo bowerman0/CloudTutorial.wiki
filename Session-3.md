@@ -24,7 +24,16 @@
   ```bash
   azure site deploymentscript –-node  
   ```
-  * Note
+  * Add the following snippet to deploy.sh after the npm packages are installed.
+  ```bash
+  # 4. Install bower packages  
+  if [ -e "$DEPLOYMENT_SOURCE/bower.json" ]; then  
+    eval $NPM_CMD install bower  
+    exitWithMessageOnError "installing bower failed"  
+    ./node_modules/.bin/bower install  
+    exitWithMessageOnError "bower failed"  
+  fi  
+  ```
 1. Bootstrap
 1. JQuery
 1. Update main page to use Bootstrap template
