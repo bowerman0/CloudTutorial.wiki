@@ -1,7 +1,7 @@
 1. Bower, the web package manager
   * Note:
-    1. [The difference between Bower and npm](http://stackoverflow.com/questions/18641899/what-is-the-difference-between-bower-and-npm)
-    1. [Nested Dependencies - Why node_modules works the way it does](http://maxogden.com/nested-dependencies.html)
+    1. The difference between [Bower and npm](http://stackoverflow.com/questions/18641899/what-is-the-difference-between-bower-and-npm)
+    1. [Why](http://maxogden.com/nested-dependencies.html) node_modules works the way it does
   * To [install Bower](http://bower.io/#install-bower), run the command:
   ```bash
   npm install -g bower
