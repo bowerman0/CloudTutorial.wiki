@@ -6,6 +6,10 @@
   ```bash
   npm install -g bower
   ```
+  * In your project, [initialize](http://bower.io/docs/creating-packages/#bowerjson) bower.json:
+  ```bash
+  bower init
+  ```
 1. Custom Kudu deployment
   * Update [deploy.sh](http://www.cptloadtest.com/2013/12/03/Git-And-Grunt-Deploy-To-Windows-Azure.aspx) to deploy 
 1. Bootstrap
