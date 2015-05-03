@@ -119,3 +119,8 @@
     }
   });
   ```
+  * Add to git 
+  ```bash
+  git add .
+  git commit -m "Add bower to manage front-end dependencies."
+  ```
