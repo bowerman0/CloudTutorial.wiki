@@ -47,6 +47,9 @@
     exitWithMessageOnError "bower failed"  
   fi  
   ```
+  * TODO: Add batch equivalent here:
+  ```batch
+  ```
 1. Bootstrap
 1. JQuery
   * User Bower to install JQuery. In your project directory, run:
