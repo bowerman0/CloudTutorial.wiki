@@ -9,6 +9,7 @@
 * [Session 5](https://github.com/bowerman0/CloudTutorial/wiki/Session-5): Paper.js
 * [Session 6](https://github.com/bowerman0/CloudTutorial/wiki/Session-6): Unit testing and mocking
 * [Session 7](https://github.com/bowerman0/CloudTutorial/wiki/Session-7): Authorization and Authentication
+* [Session 8](https://github.com/bowerman0/CloudTutorial/wiki/Session-8): Native mobile clients
 * Future sessions below...
 * Knockout.js client
 * Meteor.js client
