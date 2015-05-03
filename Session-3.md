@@ -106,3 +106,16 @@
     </body>
   </html>
   ```
+  * Add a hapi route to your public directory:
+  ```javascript
+  server.route({
+    method : "GET",
+    path : '/{param*}',
+    handler : {
+      directory : {
+        path : this.basePath + '/public',
+    listing : true
+      }
+    }
+  });
+  ```
