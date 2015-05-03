@@ -124,3 +124,4 @@
   git add .
   git commit -m "Create static assets."
   ```
+  * Experiment with [bootstrap themes](http://startbootstrap.com/template-categories/all/)
