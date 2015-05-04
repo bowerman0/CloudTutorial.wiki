@@ -207,7 +207,7 @@
   ```
 1. Kudu console
   * Go to: http://[your_website].scm.azurewebsites.net
-  * Click on the debug console
+  * Click on the debug console menu item and choose CMD
   * Navigate to the LogFiles directory
   * Navigate to the Application directory
   * Download the latest log file and view the contents
