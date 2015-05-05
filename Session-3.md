@@ -26,7 +26,7 @@
     path : '/assets/{param*}',
     handler : {
       directory : {
-        path : this.basePath + '/bower_components',
+        path : '/bower_components',
     listing : true
       }
     }
@@ -113,7 +113,7 @@
     path : '/{param*}',
     handler : {
       directory : {
-        path : this.basePath + '/public',
+        path : '/public',
     listing : true
       }
     }
