@@ -26,7 +26,7 @@
     path : '/assets/{param*}',
     handler : {
       directory : {
-        path : '/bower_components',
+        path : 'bower_components',
     listing : true
       }
     }
