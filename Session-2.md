@@ -38,6 +38,7 @@
   ```bash
    git clone https://github.com/gruntjs/grunt-init-node.git %USERPROFILE%\.grunt-init\node
   ```
+be careful about %USERPROFILE%, it could go to a different directory. 
   * Run grunt-init for node
   ```bash
   grunt-init node
