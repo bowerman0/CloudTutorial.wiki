@@ -113,7 +113,7 @@
     path : '/{param*}',
     handler : {
       directory : {
-        path : '/public',
+        path : 'public',
     listing : true
       }
     }
