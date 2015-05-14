@@ -19,7 +19,7 @@
   git add .
   git commit -m "Add bower to manage front-end dependencies."
   ```
-  * Add a hapi route to the bower_components:
+  * Add a hapi route to the bower_components in server.js:
   ```javascript
   server.route({
     method : "GET",
