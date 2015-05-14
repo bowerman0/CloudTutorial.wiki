@@ -60,6 +60,10 @@
   git add .
   git commit -m "Update kudu deployment to use bower."
   ```
+1. NOTE: if you are inside the Elekta network the git port (9418) is blocked. You will need to run the following command:
+```bash
+git config --global url."https://".insteadOf git://
+```
 1. JQuery
   * User Bower to install JQuery. In your project directory, run:
   ```bash
@@ -73,7 +77,7 @@
 1. Bootstrap
   * Use Bower to install bootstrap. In your project directory, run:
   ```bash
-  bower install bootstap --save
+  bower install bootstrap --save
   ```
   * Add to git
   ```bash
