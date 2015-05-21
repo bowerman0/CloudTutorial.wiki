@@ -25,4 +25,13 @@
   ```
   [![devDependency Status](https://david-dm.org/[your user name]/[your project name]/dev-status.svg)](https://david-dm.org/[your user name]/[your project name]#info=devDependencies)
   ```
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Add David DM badges to README.md."
+  ```
+  * push to master
+  ```bash
+  git push
+  ```
 1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
