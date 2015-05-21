@@ -1,5 +1,5 @@
 1. Add GitHub [Shields](https://github.com/badges/shields) to your project's README.md
-1. Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
+  * Continuous Integration with [Travis CI](http://docs.travis-ci.com/user/getting-started/)
   * Go to your [Travis CI profile](https://travis-ci.org/profile/) page
   * Turn on the build for your project
   * Add the the Travis CI shield to your README.md
