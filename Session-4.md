@@ -35,3 +35,19 @@
   git push
   ```
 1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
+  * Install jscoverage and coveralls (nodeunit should already be isntalled from earlier)
+  ```bash
+  npm install nodeunit jscoverage coveralls --save-dev
+  ```
+  * Add a coveralls script to "scripts" in your package.json:
+  ```javascript
+  "scripts": {
+    "test": "nodeunit test",
+    "coveralls": "jscoverage lib && YOURPACKAGE_COVERAGE=1 nodeunit --reporter=lcov test | coveralls"
+  }
+  ```
+  * Ensure your app requires instrumented code when process.env.YOURPACKAGE_COVERAGE variable is defined.
+  * Run your tests with a command like this:
+  ```bash
+  npm run coveralls
+  ```
