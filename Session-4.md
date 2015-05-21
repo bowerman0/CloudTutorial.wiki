@@ -89,3 +89,12 @@
   ```bash
   grunt converalls:your_target
   ```
+  * Add to git
+  ```bash
+  git add .
+  git commit -m "Add coveralls support."
+  ```
+  * push to master
+  ```bash
+  git push
+  ```
