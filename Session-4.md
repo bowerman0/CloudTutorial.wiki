@@ -17,4 +17,12 @@
   ```
   * The Travis CI build should be triggered and your badge should update.
 1. Dependency management with [David DM](https://david-dm.org/)
+  * Add the the David DM shield for your dependencies to your README.md
+  ```
+   [![dependency Status](https://david-dm.org/[your user name]/[your project name].svg?branch=master)](https://david-dm.org/[your user name]/[your project name])
+  ```
+  * Add the the David DM shield for your dev dependencies to your README.md
+  ```
+  [![devDependency Status](https://david-dm.org/[your user name]/[your project name]/dev-status.svg)](https://david-dm.org/[your user name]/[your project name]#info=devDependencies)
+  ```
 1. Code coverage with [Coveralls](https://coveralls.io/sign-up)
