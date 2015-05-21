@@ -89,6 +89,11 @@
   ```bash
   grunt converalls:your_target
   ```
+  * Add coveralls to your .travis.yml:
+  ```
+  after_success:
+  - coveralls
+  ```
   * Add to git
   ```bash
   git add .
