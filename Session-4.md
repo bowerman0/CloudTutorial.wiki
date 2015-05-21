@@ -98,3 +98,7 @@
   ```bash
   git push
   ```
+  * Add your code coverage badge to README.md:
+  ```
+  [![Coverage Status](https://coveralls.io/repos/[your user name]/[your project name]/badge.png?branch=master)](https://coveralls.io/r/[your user name]/[your project name]?branch=master)
+  ```
