@@ -51,3 +51,41 @@
   ```bash
   npm run coveralls
   ```
+  * Add [grunt-coveralls](https://github.com/pimterry/grunt-coveralls)
+  ```bash
+  npm install grunt-coveralls --save-dev
+  ```
+  * Add grunt-coveralls to Gruntfile.js:
+  ```javascript
+  grunt.loadNpmTasks('grunt-coveralls');
+  ```
+  * Add the coveralls task to your Grunfile.js:
+  ```javascript
+  grunt.initConfig({
+    coveralls: {
+      // Options relevant to all targets
+      options: {
+        // When true, grunt-coveralls will only print a warning rather than
+        // an error, to prevent CI builds from failing unnecessarily (e.g. if
+        // coveralls.io is down). Optional, defaults to false.
+        force: false
+      },
+
+      your_target: {
+        // LCOV coverage file (can be string, glob or array)
+        src: 'coverage-results/extra-results-*.info',
+        options: {
+          // Any options for just this target
+        }
+      },
+    },
+  });
+  ```
+  * Then run:
+  ```bash
+  grunt coveralls
+  ```
+  * or:
+  ```bash
+  grunt converalls:your_target
+  ```
