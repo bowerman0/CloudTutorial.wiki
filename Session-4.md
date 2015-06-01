@@ -46,7 +46,12 @@
     "coveralls": "jscoverage lib && YOURPACKAGE_COVERAGE=1 nodeunit --reporter=lcov test | coveralls"
   }
   ```
-  * Ensure your app requires instrumented code when process.env.YOURPACKAGE_COVERAGE variable is defined.
+  * Ensure your app [requires instrumented code](http://www.vapidspace.com/coding/2014/01/31/code-coverage-metrics-with-nodeunit/) when process.env.YOURPACKAGE_COVERAGE variable is defined. In your unit tests, change the includes to check for the instrumented unit tests (replace 'YOUR_MODULE_NAME' with unit test name):
+  ```javascript
+  module.exports = process.env.YOURPACKAGE_COVERAGE
+    ? require('./lib-cov/[YOUR_MODULE_NAME]')
+    : require('./lib/[YOUR_MODULE_NAME]')
+  ```
   * Run your tests with a command like this:
   ```bash
   npm run coveralls
